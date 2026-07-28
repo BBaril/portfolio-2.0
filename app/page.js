@@ -46,7 +46,7 @@ export default function Home() {
             I bring ideas to life with{" "}
             <span className="font-semibold text-bbBlueDark dark:text-bbBlue">curiosity</span>,{" "}
             <span className="font-semibold text-bbBlueDark dark:text-bbBlue">kindness</span>, and{" "}
-            <span className="font-semibold text-bbBlueDark dark:text-bbBlue">code</span>.
+            <span className="font-semibold text-bbBlueDark dark:text-bbBlue">structure</span>.
             Let’s build something great together!
           </p>
         </div>
